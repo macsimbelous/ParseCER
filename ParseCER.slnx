@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="ParseCER/ParseCER.csproj" />
+  <Project Path="ParseCERGUI/ParseCERGUI.csproj" Id="134b5327-44b6-483e-b08d-74dece33abb5" />
 </Solution>
