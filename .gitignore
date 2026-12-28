@@ -1,3 +1,7 @@
 ParseCER/bin/
 ParseCER/obj/
 ParseCER/cer.csv
+ParseCERGUI/bin/
+ParseCERGUI/obj/
+
+/.vs
